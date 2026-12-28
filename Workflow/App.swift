@@ -21,7 +21,7 @@ struct RepoItem: Codable, Identifiable, Hashable, Sendable {
     }
 }
 
-struct RunItem: Identifiable, Hashable, Sendable {
+struct RunItem: Codable, Identifiable, Hashable, Sendable {
     var id: Int64
     var repoID: String
     var title: String
@@ -114,6 +114,11 @@ private struct RunsResponse: Decodable {
     var workflow_runs: [Run]
 }
 
+private struct StaticStatus: Decodable {
+    var updated_at: String?
+    var repos: [String: [RunsResponse.Run]]
+}
+
 // MARK: - Store
 
 @MainActor
@@ -127,14 +132,13 @@ final class Store: ObservableObject {
     @Published var secondsLeft = 30
     @Published var errorText: String?
     @Published var notificationsAuthorized = false
-    @Published var token: String = "" {
-        didSet { UserDefaults.standard.set(token, forKey: "ghToken") }
-    }
 
     private var lastStates: [String: String] = [:]
     private var etags: [String: String] = [:]
     private var baselineDone = false
     private var suppressRepos: Set<String> = []
+    private var directIndex = 0
+    private var directBackoffUntil: Date?
 
     static let defaultRepos: [RepoItem] = [
         RepoItem(owner: "dlyuanfen", name: "workflow-ios"),
@@ -156,7 +160,11 @@ final class Store: ObservableObject {
         lastStates = defaults.dictionary(forKey: "lastStates") as? [String: String] ?? [:]
         etags = defaults.dictionary(forKey: "etags") as? [String: String] ?? [:]
         baselineDone = defaults.bool(forKey: "baselineDone")
-        token = defaults.string(forKey: "ghToken") ?? ""
+        defaults.removeObject(forKey: "ghToken")
+        if let data = defaults.data(forKey: "cachedRuns"),
+           let cached = try? JSONDecoder().decode([String: [RunItem]].self, from: data) {
+            runsByRepo = cached
+        }
     }
 
     func saveRepos() {
@@ -216,36 +224,49 @@ final class Store: ObservableObject {
         secondsLeft = 30
         defer { isRefreshing = false }
 
-        let currentRepos = repos
-        let currentToken = token
-        let currentEtags = etags
-
-        typealias FetchResult = (repo: RepoItem, runs: [RunItem]?, etag: String?, error: String?)
-        let results: [FetchResult] = await withTaskGroup(of: FetchResult.self) { group in
-            for repo in currentRepos {
-                group.addTask {
-                    await Self.fetch(repo: repo, token: currentToken, etag: currentEtags[repo.id])
+        // Primary source: static status.json generated server-side by
+        // GitHub Actions with its built-in token. Polling raw content
+        // does not consume the unauthenticated API quota (60/hour),
+        // so no user token is ever needed.
+        var covered = Set<String>()
+        var staticOK = false
+        if let status = await Self.fetchStaticStatus() {
+            staticOK = true
+            for repo in repos {
+                if let rawRuns = status.repos[repo.id], !rawRuns.isEmpty {
+                    let runs = rawRuns.map { Self.runItem(from: $0, repo: repo) }
+                    runsByRepo[repo.id] = runs
+                    detectChanges(repo: repo, runs: runs)
+                    covered.insert(repo.id)
                 }
             }
-            var collected: [FetchResult] = []
-            for await result in group { collected.append(result) }
-            return collected
         }
 
-        var firstError: String?
-        for result in results {
-            if let runs = result.runs {
-                runsByRepo[result.repo.id] = runs
-                detectChanges(repo: result.repo, runs: runs)
-            }
-            if let etag = result.etag {
-                etags[result.repo.id] = etag
-            }
-            if let error = result.error, firstError == nil {
-                firstError = error
+        // Direct API is only a fallback, staggered: at most one repo
+        // per refresh cycle, with backoff after a rate-limit reply.
+        // Six repos every 30s would need 720 requests/hour against a
+        // 60/hour unauthenticated quota; ETag 304s do not reliably
+        // exempt unauthenticated requests.
+        let uncovered = repos.filter { !covered.contains($0.id) }
+        if !uncovered.isEmpty {
+            if let until = directBackoffUntil, until > Date() {
+                // still backing off; keep cached data
+            } else {
+                let repo = uncovered[directIndex % uncovered.count]
+                directIndex += 1
+                let result = await Self.fetch(repo: repo, etag: etags[repo.id])
+                if let runs = result.runs {
+                    runsByRepo[repo.id] = runs
+                    detectChanges(repo: repo, runs: runs)
+                }
+                if let etag = result.etag { etags[repo.id] = etag }
+                if let retryAfter = result.retryAfter {
+                    directBackoffUntil = Date().addingTimeInterval(retryAfter)
+                }
             }
         }
-        errorText = firstError
+
+        errorText = staticOK ? nil : "状态源暂时连不上，显示上次数据，自动重试中"
         lastRefresh = Date()
         if !baselineDone {
             baselineDone = true
@@ -254,6 +275,37 @@ final class Store: ObservableObject {
         suppressRepos.removeAll()
         UserDefaults.standard.set(lastStates, forKey: "lastStates")
         UserDefaults.standard.set(etags, forKey: "etags")
+        if let data = try? JSONEncoder().encode(runsByRepo) {
+            UserDefaults.standard.set(data, forKey: "cachedRuns")
+        }
+    }
+
+    private nonisolated static func runItem(from run: RunsResponse.Run, repo: RepoItem) -> RunItem {
+        RunItem(id: run.id,
+                repoID: repo.id,
+                title: run.display_title ?? run.name ?? "构建",
+                workflowName: run.name ?? "",
+                status: run.status,
+                conclusion: run.conclusion,
+                htmlURL: run.html_url,
+                createdAt: ISO8601DateFormatter().date(from: run.created_at) ?? Date(),
+                runNumber: run.run_number,
+                branch: run.head_branch ?? "")
+    }
+
+    private nonisolated static func fetchStaticStatus() async -> StaticStatus? {
+        let stamp = Int(Date().timeIntervalSince1970)
+        guard let url = URL(string: "https://raw.githubusercontent.com/dlyuanfen/workflow-ios/main/status.json?t=\(stamp)") else {
+            return nil
+        }
+        var request = URLRequest(url: url)
+        request.timeoutInterval = 15
+        request.cachePolicy = .reloadIgnoringLocalCacheData
+        guard let (data, response) = try? await URLSession.shared.data(for: request),
+              (response as? HTTPURLResponse)?.statusCode == 200 else {
+            return nil
+        }
+        return try? JSONDecoder().decode(StaticStatus.self, from: data)
     }
 
     private func detectChanges(repo: RepoItem, runs: [RunItem]) {
@@ -275,51 +327,43 @@ final class Store: ObservableObject {
         lastStates = lastStates.filter { !$0.key.hasPrefix(repo.id + "#") || validKeys.contains($0.key) }
     }
 
-    private nonisolated static func fetch(repo: RepoItem, token: String, etag: String?) async -> (repo: RepoItem, runs: [RunItem]?, etag: String?, error: String?) {
+    private nonisolated static func fetch(repo: RepoItem, etag: String?) async -> (repo: RepoItem, runs: [RunItem]?, etag: String?, error: String?, retryAfter: TimeInterval?) {
         guard let url = URL(string: "https://api.github.com/repos/\(repo.owner)/\(repo.name)/actions/runs?per_page=5") else {
-            return (repo, nil, nil, "地址错误")
+            return (repo, nil, nil, "地址错误", nil)
         }
         var request = URLRequest(url: url)
         request.timeoutInterval = 20
         request.setValue("application/vnd.github+json", forHTTPHeaderField: "Accept")
         request.setValue("2022-11-28", forHTTPHeaderField: "X-GitHub-Api-Version")
         if let etag { request.setValue(etag, forHTTPHeaderField: "If-None-Match") }
-        if !token.isEmpty { request.setValue("Bearer \(token)", forHTTPHeaderField: "Authorization") }
 
         do {
             let (data, response) = try await URLSession.shared.data(for: request)
             guard let http = response as? HTTPURLResponse else {
-                return (repo, nil, nil, "网络异常")
+                return (repo, nil, nil, "网络异常", nil)
             }
             if http.statusCode == 304 {
-                return (repo, nil, etag, nil) // unchanged; does not count against rate limit
+                return (repo, nil, etag, nil, nil)
             }
             if http.statusCode == 403 || http.statusCode == 429 {
-                return (repo, nil, nil, "GitHub 限流了，在设置里填 Token 可解除")
+                var wait: TimeInterval = 600
+                if let reset = http.value(forHTTPHeaderField: "X-RateLimit-Reset"),
+                   let epoch = TimeInterval(reset) {
+                    wait = max(60, epoch - Date().timeIntervalSince1970)
+                }
+                return (repo, nil, nil, nil, wait)
             }
             if http.statusCode == 404 {
-                return (repo, nil, nil, "\(repo.id) 不存在或无权访问")
+                return (repo, nil, nil, "\(repo.id) 不存在或无权访问", nil)
             }
             guard http.statusCode == 200 else {
-                return (repo, nil, nil, "GitHub 返回 \(http.statusCode)")
+                return (repo, nil, nil, "GitHub 返回 \(http.statusCode)", nil)
             }
             let decoded = try JSONDecoder().decode(RunsResponse.self, from: data)
-            let formatter = ISO8601DateFormatter()
-            let runs = decoded.workflow_runs.map { run in
-                RunItem(id: run.id,
-                        repoID: repo.id,
-                        title: run.display_title ?? run.name ?? "构建",
-                        workflowName: run.name ?? "",
-                        status: run.status,
-                        conclusion: run.conclusion,
-                        htmlURL: run.html_url,
-                        createdAt: formatter.date(from: run.created_at) ?? Date(),
-                        runNumber: run.run_number,
-                        branch: run.head_branch ?? "")
-            }
-            return (repo, runs, http.value(forHTTPHeaderField: "ETag"), nil)
+            let runs = decoded.workflow_runs.map { Self.runItem(from: $0, repo: repo) }
+            return (repo, runs, http.value(forHTTPHeaderField: "ETag"), nil, nil)
         } catch {
-            return (repo, nil, nil, "网络不通，稍后自动重试")
+            return (repo, nil, nil, "网络不通，稍后自动重试", nil)
         }
     }
 
@@ -422,7 +466,7 @@ struct ContentView: View {
                     ForEach(store.sortedRepos) { repo in
                         repoCard(repo)
                     }
-                    Text("每 30 秒自动刷新 · 排队 / 构建 / 成功 / 失败都会推送通知\n后台时由系统调度检查（约 15 分钟起），打开 App 时实时刷新")
+                    Text("每 30 秒自动刷新 · 无需 Token\n状态由服务器每 5 分钟更新，后台通知可能延迟")
                         .font(.caption)
                         .foregroundColor(.secondary)
                         .multilineTextAlignment(.center)
@@ -667,17 +711,8 @@ struct SettingsView: View {
                     }
                 }
 
-                Section("GitHub Token（可选）") {
-                    SecureField("不填也能用", text: $store.token)
-                        .autocapitalization(.none)
-                        .autocorrectionDisabled()
-                    Text("不填时靠缓存校验防限流，一般够用；如果经常提示限流，在 GitHub 生成一个只读 Token 填进来。Token 只存在本机。")
-                        .font(.caption)
-                        .foregroundColor(.secondary)
-                }
-
                 Section("说明") {
-                    Text("打开 App 时每 30 秒刷新一次，状态变化（排队 / 开始构建 / 成功 / 失败）立即推送本地通知。App 在后台或被划掉时，iOS 只允许系统调度检查（最早约 15 分钟一次），通知可能延迟，这是系统限制。点任意一条构建记录可打开 GitHub 页面。")
+                    Text("无需填写任何 Token。构建状态由服务器定时汇总，App 每 30 秒读取一次；状态变化（排队 / 开始构建 / 成功 / 失败）推送本地通知。服务器汇总和后台检查都有系统调度延迟，通知可能晚几分钟。点任意一条构建记录可打开 GitHub 页面。")
                         .font(.footnote)
                         .foregroundColor(.secondary)
                 }
