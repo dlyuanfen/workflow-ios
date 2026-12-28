@@ -2,6 +2,50 @@
  "repos": {
   "dlyuanfen/github-store-ios": [
    {
+    "conclusion": "success",
+    "created_at": "2026-12-28T17:41:11Z",
+    "display_title": "订阅源阅读回退至 1.6.11",
+    "head_branch": "main",
+    "html_url": "https://github.com/dlyuanfen/github-store-ios/actions/runs/52349943123",
+    "id": 52349943123,
+    "name": "Build GitHub Store IPA",
+    "run_number": 48,
+    "status": "completed"
+   },
+   {
+    "conclusion": "failure",
+    "created_at": "2026-12-28T17:22:54Z",
+    "display_title": "订阅源刷新：阅读 1.6.12",
+    "head_branch": "main",
+    "html_url": "https://github.com/dlyuanfen/github-store-ios/actions/runs/52346725974",
+    "id": 52346725974,
+    "name": "Build GitHub Store IPA",
+    "run_number": 47,
+    "status": "completed"
+   },
+   {
+    "conclusion": "failure",
+    "created_at": "2026-12-28T16:53:15Z",
+    "display_title": "Refresh subscription source: 阅读 1.6.11",
+    "head_branch": "main",
+    "html_url": "https://github.com/dlyuanfen/github-store-ios/actions/runs/52341395314",
+    "id": 52341395314,
+    "name": "Build GitHub Store IPA",
+    "run_number": 46,
+    "status": "completed"
+   },
+   {
+    "conclusion": "success",
+    "created_at": "2026-12-28T15:14:21Z",
+    "display_title": "Refresh subscription source: 阅读 1.6.10",
+    "head_branch": "main",
+    "html_url": "https://github.com/dlyuanfen/github-store-ios/actions/runs/52323564191",
+    "id": 52323564191,
+    "name": "Build GitHub Store IPA",
+    "run_number": 45,
+    "status": "completed"
+   },
+   {
     "conclusion": "failure",
     "created_at": "2026-12-28T11:13:25Z",
     "display_title": "订阅源置顶 3 App 自动突破插件并自动同步更新",
@@ -10,50 +54,6 @@
     "id": 52283053558,
     "name": "Build GitHub Store IPA",
     "run_number": 44,
-    "status": "completed"
-   },
-   {
-    "conclusion": "success",
-    "created_at": "2026-12-28T07:10:10Z",
-    "display_title": "Refresh subscription source: imusic 3.0.4",
-    "head_branch": "main",
-    "html_url": "https://github.com/dlyuanfen/github-store-ios/actions/runs/52245467629",
-    "id": 52245467629,
-    "name": "Build GitHub Store IPA",
-    "run_number": 43,
-    "status": "completed"
-   },
-   {
-    "conclusion": "failure",
-    "created_at": "2026-12-28T04:22:24Z",
-    "display_title": "订阅源刷新：GitHub 商店 1.2.0",
-    "head_branch": "main",
-    "html_url": "https://github.com/dlyuanfen/github-store-ios/actions/runs/52223657980",
-    "id": 52223657980,
-    "name": "Build GitHub Store IPA",
-    "run_number": 42,
-    "status": "completed"
-   },
-   {
-    "conclusion": "success",
-    "created_at": "2026-12-28T03:37:45Z",
-    "display_title": "修复系统翻译可用性：iOS 18 API",
-    "head_branch": "main",
-    "html_url": "https://github.com/dlyuanfen/github-store-ios/actions/runs/52218253345",
-    "id": 52218253345,
-    "name": "Build GitHub Store IPA",
-    "run_number": 41,
-    "status": "completed"
-   },
-   {
-    "conclusion": "failure",
-    "created_at": "2026-12-27T20:29:12Z",
-    "display_title": "Update version assertion to 1.2.0 build 4",
-    "head_branch": "main",
-    "html_url": "https://github.com/dlyuanfen/github-store-ios/actions/runs/52167051653",
-    "id": 52167051653,
-    "name": "Build GitHub Store IPA",
-    "run_number": 40,
     "status": "completed"
    }
   ],
@@ -171,9 +171,77 @@
     "status": "completed"
    }
   ],
+  "dlyuanfen/telegram-lite-ios": [
+   {
+    "conclusion": "success",
+    "created_at": "2026-12-28T18:14:10Z",
+    "display_title": "重跑构建4（runner容量）",
+    "head_branch": "main",
+    "html_url": "https://github.com/dlyuanfen/telegram-lite-ios/actions/runs/52355715558",
+    "id": 52355715558,
+    "name": "Build Telegram Lite IPA",
+    "run_number": 13,
+    "status": "completed"
+   },
+   {
+    "conclusion": "failure",
+    "created_at": "2026-12-28T17:53:48Z",
+    "display_title": "重跑构建3（runner容量）",
+    "head_branch": "main",
+    "html_url": "https://github.com/dlyuanfen/telegram-lite-ios/actions/runs/52352136978",
+    "id": 52352136978,
+    "name": "Build Telegram Lite IPA",
+    "run_number": 12,
+    "status": "completed"
+   },
+   {
+    "conclusion": "failure",
+    "created_at": "2026-12-28T17:37:17Z",
+    "display_title": "重跑构建2（runner容量）",
+    "head_branch": "main",
+    "html_url": "https://github.com/dlyuanfen/telegram-lite-ios/actions/runs/52349276404",
+    "id": 52349276404,
+    "name": "Build Telegram Lite IPA",
+    "run_number": 11,
+    "status": "completed"
+   },
+   {
+    "conclusion": "failure",
+    "created_at": "2026-12-28T17:16:41Z",
+    "display_title": "重跑构建（runner容量）",
+    "head_branch": "main",
+    "html_url": "https://github.com/dlyuanfen/telegram-lite-ios/actions/runs/52345620868",
+    "id": 52345620868,
+    "name": "Build Telegram Lite IPA",
+    "run_number": 10,
+    "status": "completed"
+   },
+   {
+    "conclusion": "failure",
+    "created_at": "2026-12-28T16:59:11Z",
+    "display_title": "小飞机：聊天界面Muse暖白配色与圆润气泡",
+    "head_branch": "main",
+    "html_url": "https://github.com/dlyuanfen/telegram-lite-ios/actions/runs/52342431274",
+    "id": 52342431274,
+    "name": "Build Telegram Lite IPA",
+    "run_number": 9,
+    "status": "completed"
+   }
+  ],
   "dlyuanfen/workflow-ios": [
    {
     "conclusion": null,
+    "created_at": "2026-12-28T23:08:53Z",
+    "display_title": "Update status",
+    "head_branch": "main",
+    "html_url": "https://github.com/dlyuanfen/workflow-ios/actions/runs/52405513874",
+    "id": 52405513874,
+    "name": "Update status",
+    "run_number": 3,
+    "status": "in_progress"
+   },
+   {
+    "conclusion": "success",
     "created_at": "2026-12-28T12:57:11Z",
     "display_title": "Update status",
     "head_branch": "main",
@@ -181,7 +249,7 @@
     "id": 52299661994,
     "name": "Update status",
     "run_number": 2,
-    "status": "in_progress"
+    "status": "completed"
    },
    {
     "conclusion": "success",
@@ -215,76 +283,65 @@
     "name": "Build IPA",
     "run_number": 4,
     "status": "completed"
-   },
-   {
-    "conclusion": "success",
-    "created_at": "2026-12-28T01:42:20Z",
-    "display_title": "fix(ci): use -scheme Workflow with -derivedDataPath",
-    "head_branch": "main",
-    "html_url": "https://github.com/dlyuanfen/workflow-ios/actions/runs/52204111821",
-    "id": 52204111821,
-    "name": "Build IPA",
-    "run_number": 3,
-    "status": "completed"
    }
   ],
   "dlyuanfen/yuedu": [
    {
     "conclusion": "success",
-    "created_at": "2026-12-27T16:54:18Z",
-    "display_title": "阅读 1.6.10：修复 Edge 在线语音听书（Sec-MS-GEC v2）",
+    "created_at": "2026-12-28T17:36:34Z",
+    "display_title": "阅读更新渠道回退至 1.6.11",
     "head_branch": "main",
-    "html_url": "https://github.com/dlyuanfen/yuedu/actions/runs/52140892190",
-    "id": 52140892190,
+    "html_url": "https://github.com/dlyuanfen/yuedu/actions/runs/52349150420",
+    "id": 52349150420,
     "name": "Build Banye plugin",
-    "run_number": 114,
-    "status": "completed"
-   },
-   {
-    "conclusion": "success",
-    "created_at": "2026-12-27T14:12:12Z",
-    "display_title": "阅读 update.json/update-ipa.json 刷新至 1.6.9",
-    "head_branch": "main",
-    "html_url": "https://github.com/dlyuanfen/yuedu/actions/runs/52120864253",
-    "id": 52120864253,
-    "name": "Build Banye plugin",
-    "run_number": 113,
-    "status": "completed"
-   },
-   {
-    "conclusion": "success",
-    "created_at": "2026-12-27T13:47:33Z",
-    "display_title": "fix: 阅读 1.6.9 SearchModel.searchOne missing return",
-    "head_branch": "main",
-    "html_url": "https://github.com/dlyuanfen/yuedu/actions/runs/52117905880",
-    "id": 52117905880,
-    "name": "Build Banye plugin",
-    "run_number": 112,
+    "run_number": 121,
     "status": "completed"
    },
    {
     "conclusion": "failure",
-    "created_at": "2026-12-27T13:43:53Z",
-    "display_title": "feat: 阅读 1.6.9 Edge语音/自动换源/听书定时/章节预加载/书源测速排序",
+    "created_at": "2026-12-28T17:16:21Z",
+    "display_title": "阅读 update.json/update-ipa.json 刷新至 1.6.12",
     "head_branch": "main",
-    "html_url": "https://github.com/dlyuanfen/yuedu/actions/runs/52117474520",
-    "id": 52117474520,
+    "html_url": "https://github.com/dlyuanfen/yuedu/actions/runs/52345560679",
+    "id": 52345560679,
     "name": "Build Banye plugin",
-    "run_number": 111,
+    "run_number": 120,
     "status": "completed"
    },
    {
     "conclusion": "success",
-    "created_at": "2026-12-25T14:53:54Z",
-    "display_title": "阅读 update-ipa.json 1.6.8 修复版 IPA 通道",
+    "created_at": "2026-12-28T17:01:33Z",
+    "display_title": "阅读 1.6.12：主界面按效果图重做（书架大标题/搜索条/筛选/进度条，底部书架发现我的三标签）",
     "head_branch": "main",
-    "html_url": "https://github.com/dlyuanfen/yuedu/actions/runs/51802852964",
-    "id": 51802852964,
+    "html_url": "https://github.com/dlyuanfen/yuedu/actions/runs/52342869314",
+    "id": 52342869314,
     "name": "Build Banye plugin",
-    "run_number": 110,
+    "run_number": 119,
+    "status": "completed"
+   },
+   {
+    "conclusion": "success",
+    "created_at": "2026-12-28T16:47:01Z",
+    "display_title": "阅读 update.json/update-ipa.json 刷新至 1.6.11",
+    "head_branch": "main",
+    "html_url": "https://github.com/dlyuanfen/yuedu/actions/runs/52340296235",
+    "id": 52340296235,
+    "name": "Build Banye plugin",
+    "run_number": 118,
+    "status": "completed"
+   },
+   {
+    "conclusion": "success",
+    "created_at": "2026-12-28T15:30:56Z",
+    "display_title": "Decode app icon before generating project",
+    "head_branch": "main",
+    "html_url": "https://github.com/dlyuanfen/yuedu/actions/runs/52326589875",
+    "id": 52326589875,
+    "name": "Build Banye plugin",
+    "run_number": 117,
     "status": "completed"
    }
   ]
  },
- "updated_at": "2026-12-28T12:57:28Z"
+ "updated_at": "2026-12-28T23:09:05Z"
 }
