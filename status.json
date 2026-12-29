@@ -3,6 +3,28 @@
   "dlyuanfen/github-store-ios": [
    {
     "conclusion": "success",
+    "created_at": "2026-12-29T10:52:25Z",
+    "display_title": "订阅源刷新：阅读 1.6.14（中间下拉返回书架）",
+    "head_branch": "main",
+    "html_url": "https://github.com/dlyuanfen/github-store-ios/actions/runs/52504985119",
+    "id": 52504985119,
+    "name": "Build GitHub Store IPA",
+    "run_number": 52,
+    "status": "completed"
+   },
+   {
+    "conclusion": "failure",
+    "created_at": "2026-12-29T08:42:02Z",
+    "display_title": "订阅源刷新：阅读 1.6.13（界面质感第二批）",
+    "head_branch": "main",
+    "html_url": "https://github.com/dlyuanfen/github-store-ios/actions/runs/52483927683",
+    "id": 52483927683,
+    "name": "Build GitHub Store IPA",
+    "run_number": 51,
+    "status": "completed"
+   },
+   {
+    "conclusion": "success",
     "created_at": "2026-12-29T02:31:49Z",
     "display_title": "订阅源刷新：清理红果说明表述",
     "head_branch": "main",
@@ -32,28 +54,6 @@
     "id": 52349943123,
     "name": "Build GitHub Store IPA",
     "run_number": 48,
-    "status": "completed"
-   },
-   {
-    "conclusion": "failure",
-    "created_at": "2026-12-28T17:22:54Z",
-    "display_title": "订阅源刷新：阅读 1.6.12",
-    "head_branch": "main",
-    "html_url": "https://github.com/dlyuanfen/github-store-ios/actions/runs/52346725974",
-    "id": 52346725974,
-    "name": "Build GitHub Store IPA",
-    "run_number": 47,
-    "status": "completed"
-   },
-   {
-    "conclusion": "failure",
-    "created_at": "2026-12-28T16:53:15Z",
-    "display_title": "Refresh subscription source: 阅读 1.6.11",
-    "head_branch": "main",
-    "html_url": "https://github.com/dlyuanfen/github-store-ios/actions/runs/52341395314",
-    "id": 52341395314,
-    "name": "Build GitHub Store IPA",
-    "run_number": 46,
     "status": "completed"
    }
   ],
@@ -117,6 +117,17 @@
   "dlyuanfen/imusic": [
    {
     "conclusion": "success",
+    "created_at": "2026-12-29T11:47:42Z",
+    "display_title": "介绍文案清理：只写功能，不写基于/上游说法",
+    "head_branch": "main",
+    "html_url": "https://github.com/dlyuanfen/imusic/actions/runs/52513993909",
+    "id": 52513993909,
+    "name": "Build Antunes plugin",
+    "run_number": 131,
+    "status": "completed"
+   },
+   {
+    "conclusion": "success",
     "created_at": "2026-12-29T02:50:22Z",
     "display_title": "Build imusic CarPlay test IPA",
     "head_branch": "main",
@@ -157,17 +168,6 @@
     "id": 52415162891,
     "name": "Build Antunes IPA (iOS)",
     "run_number": 19,
-    "status": "completed"
-   },
-   {
-    "conclusion": "success",
-    "created_at": "2026-12-29T00:11:15Z",
-    "display_title": "build: Antunes 5.6 + LyricReadingsFix (imusic 3.0.5)",
-    "head_branch": "main",
-    "html_url": "https://github.com/dlyuanfen/imusic/actions/runs/52414705403",
-    "id": 52414705403,
-    "name": "Build Antunes plugin",
-    "run_number": 130,
     "status": "completed"
    }
   ],
@@ -231,6 +231,17 @@
   "dlyuanfen/workflow-ios": [
    {
     "conclusion": null,
+    "created_at": "2026-12-29T13:00:10Z",
+    "display_title": "Update status",
+    "head_branch": "main",
+    "html_url": "https://github.com/dlyuanfen/workflow-ios/actions/runs/52525891109",
+    "id": 52525891109,
+    "name": "Update status",
+    "run_number": 5,
+    "status": "in_progress"
+   },
+   {
+    "conclusion": "success",
     "created_at": "2026-12-29T04:37:19Z",
     "display_title": "Update status",
     "head_branch": "main",
@@ -238,7 +249,7 @@
     "id": 52450089796,
     "name": "Update status",
     "run_number": 4,
-    "status": "in_progress"
+    "status": "completed"
    },
    {
     "conclusion": "success",
@@ -272,76 +283,65 @@
     "name": "Update status",
     "run_number": 1,
     "status": "completed"
-   },
-   {
-    "conclusion": "success",
-    "created_at": "2026-12-28T04:05:19Z",
-    "display_title": "Add update-status workflow",
-    "head_branch": "main",
-    "html_url": "https://github.com/dlyuanfen/workflow-ios/actions/runs/52221521120",
-    "id": 52221521120,
-    "name": "Build IPA",
-    "run_number": 5,
-    "status": "completed"
    }
   ],
   "dlyuanfen/yuedu": [
    {
     "conclusion": "success",
-    "created_at": "2026-12-28T17:36:34Z",
-    "display_title": "阅读更新渠道回退至 1.6.11",
+    "created_at": "2026-12-29T11:44:13Z",
+    "display_title": "更新 README.md",
     "head_branch": "main",
-    "html_url": "https://github.com/dlyuanfen/yuedu/actions/runs/52349150420",
-    "id": 52349150420,
+    "html_url": "https://github.com/dlyuanfen/yuedu/actions/runs/52513435523",
+    "id": 52513435523,
     "name": "Build Banye plugin",
-    "run_number": 121,
+    "run_number": 131,
+    "status": "completed"
+   },
+   {
+    "conclusion": "success",
+    "created_at": "2026-12-29T11:42:38Z",
+    "display_title": "更新 README.md",
+    "head_branch": "main",
+    "html_url": "https://github.com/dlyuanfen/yuedu/actions/runs/52513178154",
+    "id": 52513178154,
+    "name": "Build Banye plugin",
+    "run_number": 130,
+    "status": "completed"
+   },
+   {
+    "conclusion": "success",
+    "created_at": "2026-12-29T10:48:22Z",
+    "display_title": "阅读 update.json/update-ipa.json 刷新至 1.6.14",
+    "head_branch": "main",
+    "html_url": "https://github.com/dlyuanfen/yuedu/actions/runs/52504328013",
+    "id": 52504328013,
+    "name": "Build Banye plugin",
+    "run_number": 129,
+    "status": "completed"
+   },
+   {
+    "conclusion": "success",
+    "created_at": "2026-12-29T10:31:43Z",
+    "display_title": "阅读 1.6.14 构建重试 4（runner 容量取消后重新触发）",
+    "head_branch": "main",
+    "html_url": "https://github.com/dlyuanfen/yuedu/actions/runs/52501652255",
+    "id": 52501652255,
+    "name": "Build Banye plugin",
+    "run_number": 128,
     "status": "completed"
    },
    {
     "conclusion": "failure",
-    "created_at": "2026-12-28T17:16:21Z",
-    "display_title": "阅读 update.json/update-ipa.json 刷新至 1.6.12",
+    "created_at": "2026-12-29T10:10:28Z",
+    "display_title": "阅读 1.6.14 构建重试 3（runner 容量取消后重新触发）",
     "head_branch": "main",
-    "html_url": "https://github.com/dlyuanfen/yuedu/actions/runs/52345560679",
-    "id": 52345560679,
+    "html_url": "https://github.com/dlyuanfen/yuedu/actions/runs/52498164402",
+    "id": 52498164402,
     "name": "Build Banye plugin",
-    "run_number": 120,
-    "status": "completed"
-   },
-   {
-    "conclusion": "success",
-    "created_at": "2026-12-28T17:01:33Z",
-    "display_title": "阅读 1.6.12：主界面按效果图重做（书架大标题/搜索条/筛选/进度条，底部书架发现我的三标签）",
-    "head_branch": "main",
-    "html_url": "https://github.com/dlyuanfen/yuedu/actions/runs/52342869314",
-    "id": 52342869314,
-    "name": "Build Banye plugin",
-    "run_number": 119,
-    "status": "completed"
-   },
-   {
-    "conclusion": "success",
-    "created_at": "2026-12-28T16:47:01Z",
-    "display_title": "阅读 update.json/update-ipa.json 刷新至 1.6.11",
-    "head_branch": "main",
-    "html_url": "https://github.com/dlyuanfen/yuedu/actions/runs/52340296235",
-    "id": 52340296235,
-    "name": "Build Banye plugin",
-    "run_number": 118,
-    "status": "completed"
-   },
-   {
-    "conclusion": "success",
-    "created_at": "2026-12-28T15:30:56Z",
-    "display_title": "Decode app icon before generating project",
-    "head_branch": "main",
-    "html_url": "https://github.com/dlyuanfen/yuedu/actions/runs/52326589875",
-    "id": 52326589875,
-    "name": "Build Banye plugin",
-    "run_number": 117,
+    "run_number": 127,
     "status": "completed"
    }
   ]
  },
- "updated_at": "2026-12-29T04:37:30Z"
+ "updated_at": "2026-12-29T13:00:21Z"
 }
