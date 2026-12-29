@@ -3,6 +3,28 @@
   "dlyuanfen/github-store-ios": [
    {
     "conclusion": "success",
+    "created_at": "2026-12-29T02:31:49Z",
+    "display_title": "订阅源刷新：清理红果说明表述",
+    "head_branch": "main",
+    "html_url": "https://github.com/dlyuanfen/github-store-ios/actions/runs/52433776591",
+    "id": 52433776591,
+    "name": "Build GitHub Store IPA",
+    "run_number": 50,
+    "status": "completed"
+   },
+   {
+    "conclusion": "success",
+    "created_at": "2026-12-29T02:24:27Z",
+    "display_title": "订阅源刷新：imusic 3.0.5（Antunes 5.6）",
+    "head_branch": "main",
+    "html_url": "https://github.com/dlyuanfen/github-store-ios/actions/runs/52432803584",
+    "id": 52432803584,
+    "name": "Build GitHub Store IPA",
+    "run_number": 49,
+    "status": "completed"
+   },
+   {
+    "conclusion": "success",
     "created_at": "2026-12-28T17:41:11Z",
     "display_title": "订阅源阅读回退至 1.6.11",
     "head_branch": "main",
@@ -32,28 +54,6 @@
     "id": 52341395314,
     "name": "Build GitHub Store IPA",
     "run_number": 46,
-    "status": "completed"
-   },
-   {
-    "conclusion": "success",
-    "created_at": "2026-12-28T15:14:21Z",
-    "display_title": "Refresh subscription source: 阅读 1.6.10",
-    "head_branch": "main",
-    "html_url": "https://github.com/dlyuanfen/github-store-ios/actions/runs/52323564191",
-    "id": 52323564191,
-    "name": "Build GitHub Store IPA",
-    "run_number": 45,
-    "status": "completed"
-   },
-   {
-    "conclusion": "failure",
-    "created_at": "2026-12-28T11:13:25Z",
-    "display_title": "订阅源置顶 3 App 自动突破插件并自动同步更新",
-    "head_branch": "main",
-    "html_url": "https://github.com/dlyuanfen/github-store-ios/actions/runs/52283053558",
-    "id": 52283053558,
-    "name": "Build GitHub Store IPA",
-    "run_number": 44,
     "status": "completed"
    }
   ],
@@ -117,57 +117,57 @@
   "dlyuanfen/imusic": [
    {
     "conclusion": "success",
-    "created_at": "2026-12-28T05:52:53Z",
-    "display_title": "Update Antunes ref to 04f6c59 and IPA_VERSION to 3.0.4",
+    "created_at": "2026-12-29T02:50:22Z",
+    "display_title": "Build imusic CarPlay test IPA",
     "head_branch": "main",
-    "html_url": "https://github.com/dlyuanfen/imusic/actions/runs/52234979766",
-    "id": 52234979766,
-    "name": "Build Antunes IPA (iOS)",
-    "run_number": 17,
+    "html_url": "https://github.com/dlyuanfen/imusic/actions/runs/52436176948",
+    "id": 52436176948,
+    "name": "Build imusic CarPlay test IPA",
+    "run_number": 2,
     "status": "completed"
    },
    {
     "conclusion": "success",
-    "created_at": "2026-12-28T05:52:13Z",
-    "display_title": "Update Antunes ref to 04f6c59 in build-plugin",
+    "created_at": "2026-12-29T02:32:59Z",
+    "display_title": "Build imusic CarPlay test IPA",
     "head_branch": "main",
-    "html_url": "https://github.com/dlyuanfen/imusic/actions/runs/52234896891",
-    "id": 52234896891,
-    "name": "Build Antunes plugin",
-    "run_number": 128,
-    "status": "completed"
-   },
-   {
-    "conclusion": "failure",
-    "created_at": "2026-12-28T05:50:02Z",
-    "display_title": "imusic 3.0.4: follow Antunes 5.5 (04f6c59), bottom bar unchanged, dua…",
-    "head_branch": "main",
-    "html_url": "https://github.com/dlyuanfen/imusic/actions/runs/52234616740",
-    "id": 52234616740,
-    "name": "Build Antunes IPA (iOS)",
-    "run_number": 16,
-    "status": "completed"
-   },
-   {
-    "conclusion": "failure",
-    "created_at": "2026-12-28T05:50:02Z",
-    "display_title": "imusic 3.0.4: follow Antunes 5.5 (04f6c59), bottom bar unchanged, dua…",
-    "head_branch": "main",
-    "html_url": "https://github.com/dlyuanfen/imusic/actions/runs/52234616739",
-    "id": 52234616739,
-    "name": "Build Antunes plugin",
-    "run_number": 127,
+    "html_url": "https://github.com/dlyuanfen/imusic/actions/runs/52433928675",
+    "id": 52433928675,
+    "name": "Build imusic CarPlay test IPA",
+    "run_number": 1,
     "status": "completed"
    },
    {
     "conclusion": "success",
-    "created_at": "2026-12-27T13:44:44Z",
-    "display_title": "chore: bump Antunes to 5.3 for imusic 3.0.3",
+    "created_at": "2026-12-29T02:10:25Z",
+    "display_title": "icon: clay vinyl AppIcon (imusic 3.0.5)",
     "head_branch": "main",
-    "html_url": "https://github.com/dlyuanfen/imusic/actions/runs/52117573033",
-    "id": 52117573033,
+    "html_url": "https://github.com/dlyuanfen/imusic/actions/runs/52430956156",
+    "id": 52430956156,
     "name": "Build Antunes IPA (iOS)",
-    "run_number": 15,
+    "run_number": 20,
+    "status": "completed"
+   },
+   {
+    "conclusion": "success",
+    "created_at": "2026-12-29T00:14:29Z",
+    "display_title": "build: Antunes 5.6, IPA 3.0.5, clay vinyl icon",
+    "head_branch": "main",
+    "html_url": "https://github.com/dlyuanfen/imusic/actions/runs/52415162891",
+    "id": 52415162891,
+    "name": "Build Antunes IPA (iOS)",
+    "run_number": 19,
+    "status": "completed"
+   },
+   {
+    "conclusion": "success",
+    "created_at": "2026-12-29T00:11:15Z",
+    "display_title": "build: Antunes 5.6 + LyricReadingsFix (imusic 3.0.5)",
+    "head_branch": "main",
+    "html_url": "https://github.com/dlyuanfen/imusic/actions/runs/52414705403",
+    "id": 52414705403,
+    "name": "Build Antunes plugin",
+    "run_number": 130,
     "status": "completed"
    }
   ],
@@ -231,6 +231,17 @@
   "dlyuanfen/workflow-ios": [
    {
     "conclusion": null,
+    "created_at": "2026-12-29T04:37:19Z",
+    "display_title": "Update status",
+    "head_branch": "main",
+    "html_url": "https://github.com/dlyuanfen/workflow-ios/actions/runs/52450089796",
+    "id": 52450089796,
+    "name": "Update status",
+    "run_number": 4,
+    "status": "in_progress"
+   },
+   {
+    "conclusion": "success",
     "created_at": "2026-12-28T23:08:53Z",
     "display_title": "Update status",
     "head_branch": "main",
@@ -238,7 +249,7 @@
     "id": 52405513874,
     "name": "Update status",
     "run_number": 3,
-    "status": "in_progress"
+    "status": "completed"
    },
    {
     "conclusion": "success",
@@ -271,17 +282,6 @@
     "id": 52221521120,
     "name": "Build IPA",
     "run_number": 5,
-    "status": "completed"
-   },
-   {
-    "conclusion": "failure",
-    "created_at": "2026-12-28T03:48:47Z",
-    "display_title": "免Token: App改读服务器汇总status.json, 去掉Token设置, 直连错峰退避兜底",
-    "head_branch": "main",
-    "html_url": "https://github.com/dlyuanfen/workflow-ios/actions/runs/52219578834",
-    "id": 52219578834,
-    "name": "Build IPA",
-    "run_number": 4,
     "status": "completed"
    }
   ],
@@ -343,5 +343,5 @@
    }
   ]
  },
- "updated_at": "2026-12-28T23:09:05Z"
+ "updated_at": "2026-12-29T04:37:30Z"
 }
