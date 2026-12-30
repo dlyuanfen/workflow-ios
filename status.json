@@ -3,6 +3,28 @@
   "dlyuanfen/github-store-ios": [
    {
     "conclusion": "success",
+    "created_at": "2026-12-30T00:38:50Z",
+    "display_title": "收藏 Cyanide Terminus 并置顶订阅源最上面：生成器加 pre-release 回退，index 刷新",
+    "head_branch": "main",
+    "html_url": "https://github.com/dlyuanfen/github-store-ios/actions/runs/52647564526",
+    "id": 52647564526,
+    "name": "Build GitHub Store IPA",
+    "run_number": 54,
+    "status": "completed"
+   },
+   {
+    "conclusion": "success",
+    "created_at": "2026-12-29T23:47:14Z",
+    "display_title": "订阅源刷新：介绍文案清理（只写功能）",
+    "head_branch": "main",
+    "html_url": "https://github.com/dlyuanfen/github-store-ios/actions/runs/52639790199",
+    "id": 52639790199,
+    "name": "Build GitHub Store IPA",
+    "run_number": 53,
+    "status": "completed"
+   },
+   {
+    "conclusion": "success",
     "created_at": "2026-12-29T10:52:25Z",
     "display_title": "订阅源刷新：阅读 1.6.14（中间下拉返回书架）",
     "head_branch": "main",
@@ -32,28 +54,6 @@
     "id": 52433776591,
     "name": "Build GitHub Store IPA",
     "run_number": 50,
-    "status": "completed"
-   },
-   {
-    "conclusion": "success",
-    "created_at": "2026-12-29T02:24:27Z",
-    "display_title": "订阅源刷新：imusic 3.0.5（Antunes 5.6）",
-    "head_branch": "main",
-    "html_url": "https://github.com/dlyuanfen/github-store-ios/actions/runs/52432803584",
-    "id": 52432803584,
-    "name": "Build GitHub Store IPA",
-    "run_number": 49,
-    "status": "completed"
-   },
-   {
-    "conclusion": "success",
-    "created_at": "2026-12-28T17:41:11Z",
-    "display_title": "订阅源阅读回退至 1.6.11",
-    "head_branch": "main",
-    "html_url": "https://github.com/dlyuanfen/github-store-ios/actions/runs/52349943123",
-    "id": 52349943123,
-    "name": "Build GitHub Store IPA",
-    "run_number": 48,
     "status": "completed"
    }
   ],
@@ -174,6 +174,17 @@
   "dlyuanfen/telegram-lite-ios": [
    {
     "conclusion": "success",
+    "created_at": "2026-12-29T23:38:39Z",
+    "display_title": "介绍文案清理：只写功能，不写基于说法",
+    "head_branch": "main",
+    "html_url": "https://github.com/dlyuanfen/telegram-lite-ios/actions/runs/52638505174",
+    "id": 52638505174,
+    "name": "Build Telegram Lite IPA",
+    "run_number": 14,
+    "status": "completed"
+   },
+   {
+    "conclusion": "success",
     "created_at": "2026-12-28T18:14:10Z",
     "display_title": "重跑构建4（runner容量）",
     "head_branch": "main",
@@ -215,22 +226,22 @@
     "name": "Build Telegram Lite IPA",
     "run_number": 10,
     "status": "completed"
-   },
-   {
-    "conclusion": "failure",
-    "created_at": "2026-12-28T16:59:11Z",
-    "display_title": "小飞机：聊天界面Muse暖白配色与圆润气泡",
-    "head_branch": "main",
-    "html_url": "https://github.com/dlyuanfen/telegram-lite-ios/actions/runs/52342431274",
-    "id": 52342431274,
-    "name": "Build Telegram Lite IPA",
-    "run_number": 9,
-    "status": "completed"
    }
   ],
   "dlyuanfen/workflow-ios": [
    {
     "conclusion": null,
+    "created_at": "2026-12-30T01:34:56Z",
+    "display_title": "Update status",
+    "head_branch": "main",
+    "html_url": "https://github.com/dlyuanfen/workflow-ios/actions/runs/52655694960",
+    "id": 52655694960,
+    "name": "Update status",
+    "run_number": 7,
+    "status": "in_progress"
+   },
+   {
+    "conclusion": "success",
     "created_at": "2026-12-29T20:38:58Z",
     "display_title": "Update status",
     "head_branch": "main",
@@ -238,7 +249,7 @@
     "id": 52609071255,
     "name": "Update status",
     "run_number": 6,
-    "status": "in_progress"
+    "status": "completed"
    },
    {
     "conclusion": "success",
@@ -271,17 +282,6 @@
     "id": 52405513874,
     "name": "Update status",
     "run_number": 3,
-    "status": "completed"
-   },
-   {
-    "conclusion": "success",
-    "created_at": "2026-12-28T12:57:11Z",
-    "display_title": "Update status",
-    "head_branch": "main",
-    "html_url": "https://github.com/dlyuanfen/workflow-ios/actions/runs/52299661994",
-    "id": 52299661994,
-    "name": "Update status",
-    "run_number": 2,
     "status": "completed"
    }
   ],
@@ -343,5 +343,5 @@
    }
   ]
  },
- "updated_at": "2026-12-29T20:39:11Z"
+ "updated_at": "2026-12-30T01:35:08Z"
 }
