@@ -3,171 +3,171 @@
   "dlyuanfen/github-store-ios": [
    {
     "conclusion": "success",
-    "created_at": "2026-12-30T15:24:19Z",
-    "display_title": "订阅源刷新：红果 1.2.9（固定浅色界面）插件与 IPA 更新",
+    "created_at": "2026-12-30T20:04:56Z",
+    "display_title": "订阅源刷新：红果 1.3.0",
     "head_branch": "main",
-    "html_url": "https://github.com/dlyuanfen/github-store-ios/actions/runs/52780167172",
-    "id": 52780167172,
+    "html_url": "https://github.com/dlyuanfen/github-store-ios/actions/runs/52829750089",
+    "id": 52829750089,
     "name": "Build GitHub Store IPA",
-    "run_number": 57,
+    "run_number": 63,
     "status": "completed"
    },
    {
     "conclusion": "success",
-    "created_at": "2026-12-30T11:31:41Z",
-    "display_title": "爱学习订阅源图标：生成器 iconURL 指向 aixuexi-ios 仓库 AppIcon，刷新 index（介绍去掉数学即将加入）",
+    "created_at": "2026-12-30T19:40:42Z",
+    "display_title": "订阅源刷新：爱学习 1.4.3",
     "head_branch": "main",
-    "html_url": "https://github.com/dlyuanfen/github-store-ios/actions/runs/52741037125",
-    "id": 52741037125,
+    "html_url": "https://github.com/dlyuanfen/github-store-ios/actions/runs/52825687399",
+    "id": 52825687399,
     "name": "Build GitHub Store IPA",
-    "run_number": 56,
+    "run_number": 62,
     "status": "completed"
    },
    {
     "conclusion": "success",
-    "created_at": "2026-12-30T10:56:33Z",
-    "display_title": "爱学习 1.3.0 加入订阅源，置顶 Cyanide 之后第二位：生成器加 OWN 条目与功能介绍，index 刷新",
+    "created_at": "2026-12-30T19:36:54Z",
+    "display_title": "订阅源刷新：imusic 3.0.6",
     "head_branch": "main",
-    "html_url": "https://github.com/dlyuanfen/github-store-ios/actions/runs/52735412957",
-    "id": 52735412957,
+    "html_url": "https://github.com/dlyuanfen/github-store-ios/actions/runs/52825051694",
+    "id": 52825051694,
     "name": "Build GitHub Store IPA",
-    "run_number": 55,
+    "run_number": 61,
     "status": "completed"
    },
    {
     "conclusion": "success",
-    "created_at": "2026-12-30T00:38:50Z",
-    "display_title": "收藏 Cyanide Terminus 并置顶订阅源最上面：生成器加 pre-release 回退，index 刷新",
+    "created_at": "2026-12-30T19:07:05Z",
+    "display_title": "订阅源刷新：爱学习 1.4.2",
     "head_branch": "main",
-    "html_url": "https://github.com/dlyuanfen/github-store-ios/actions/runs/52647564526",
-    "id": 52647564526,
+    "html_url": "https://github.com/dlyuanfen/github-store-ios/actions/runs/52819905401",
+    "id": 52819905401,
     "name": "Build GitHub Store IPA",
-    "run_number": 54,
+    "run_number": 60,
     "status": "completed"
    },
    {
     "conclusion": "success",
-    "created_at": "2026-12-29T23:47:14Z",
-    "display_title": "订阅源刷新：介绍文案清理（只写功能）",
+    "created_at": "2026-12-30T17:44:34Z",
+    "display_title": "订阅源刷新：爱学习 1.4.1",
     "head_branch": "main",
-    "html_url": "https://github.com/dlyuanfen/github-store-ios/actions/runs/52639790199",
-    "id": 52639790199,
+    "html_url": "https://github.com/dlyuanfen/github-store-ios/actions/runs/52805453137",
+    "id": 52805453137,
     "name": "Build GitHub Store IPA",
-    "run_number": 53,
+    "run_number": 59,
     "status": "completed"
    }
   ],
   "dlyuanfen/hongguo": [
    {
     "conclusion": "success",
-    "created_at": "2026-12-30T14:38:15Z",
-    "display_title": "红果 1.2.9：固定浅色界面，不再把宿主窗口切成深色",
+    "created_at": "2026-12-30T19:07:45Z",
+    "display_title": "红果 1.3.0：重触发插件构建（容量取消）",
     "head_branch": "main",
-    "html_url": "https://github.com/dlyuanfen/hongguo/actions/runs/52771867041",
-    "id": 52771867041,
+    "html_url": "https://github.com/dlyuanfen/hongguo/actions/runs/52820023100",
+    "id": 52820023100,
     "name": "Build Hongguo IPA",
-    "run_number": 18,
+    "run_number": 22,
     "status": "completed"
    },
    {
     "conclusion": "success",
-    "created_at": "2026-12-30T14:38:15Z",
-    "display_title": "红果 1.2.9：固定浅色界面，不再把宿主窗口切成深色",
+    "created_at": "2026-12-30T19:07:45Z",
+    "display_title": "红果 1.3.0：重触发插件构建（容量取消）",
     "head_branch": "main",
-    "html_url": "https://github.com/dlyuanfen/hongguo/actions/runs/52771867033",
-    "id": 52771867033,
+    "html_url": "https://github.com/dlyuanfen/hongguo/actions/runs/52820023087",
+    "id": 52820023087,
     "name": "Build Hongguo plugin",
-    "run_number": 36,
+    "run_number": 40,
     "status": "completed"
    },
    {
     "conclusion": "success",
-    "created_at": "2026-12-29T13:17:53Z",
-    "display_title": "介绍文案清理：只写功能，不写基于/上游说法",
+    "created_at": "2026-12-30T18:42:44Z",
+    "display_title": "红果 1.3.0：修复清晰度菜单嵌套（上游已含下载画质菜单）",
     "head_branch": "main",
-    "html_url": "https://github.com/dlyuanfen/hongguo/actions/runs/52528971242",
-    "id": 52528971242,
-    "name": "Build Hongguo plugin",
-    "run_number": 35,
-    "status": "completed"
-   },
-   {
-    "conclusion": "success",
-    "created_at": "2026-12-29T13:17:53Z",
-    "display_title": "介绍文案清理：只写功能，不写基于/上游说法",
-    "head_branch": "main",
-    "html_url": "https://github.com/dlyuanfen/hongguo/actions/runs/52528971168",
-    "id": 52528971168,
+    "html_url": "https://github.com/dlyuanfen/hongguo/actions/runs/52815705777",
+    "id": 52815705777,
     "name": "Build Hongguo IPA",
-    "run_number": 17,
+    "run_number": 21,
     "status": "completed"
    },
    {
-    "conclusion": "success",
-    "created_at": "2026-12-27T13:55:52Z",
-    "display_title": "fix: 补回 UpdateSource 补丁中 PlaybackLineSettings 新文件",
+    "conclusion": "failure",
+    "created_at": "2026-12-30T18:42:44Z",
+    "display_title": "红果 1.3.0：修复清晰度菜单嵌套（上游已含下载画质菜单）",
     "head_branch": "main",
-    "html_url": "https://github.com/dlyuanfen/hongguo/actions/runs/52118876126",
-    "id": 52118876126,
+    "html_url": "https://github.com/dlyuanfen/hongguo/actions/runs/52815705745",
+    "id": 52815705745,
     "name": "Build Hongguo plugin",
-    "run_number": 34,
+    "run_number": 39,
+    "status": "completed"
+   },
+   {
+    "conclusion": "failure",
+    "created_at": "2026-12-30T18:15:14Z",
+    "display_title": "红果 1.3.0：workflow 更新",
+    "head_branch": "main",
+    "html_url": "https://github.com/dlyuanfen/hongguo/actions/runs/52810869916",
+    "id": 52810869916,
+    "name": "Build Hongguo plugin",
+    "run_number": 38,
     "status": "completed"
    }
   ],
   "dlyuanfen/imusic": [
    {
     "conclusion": "success",
-    "created_at": "2026-12-29T11:47:42Z",
-    "display_title": "介绍文案清理：只写功能，不写基于/上游说法",
+    "created_at": "2026-12-30T19:01:20Z",
+    "display_title": "imusic 3.0.6：修复设置页预览样式残留 dual/solid 编译错误",
     "head_branch": "main",
-    "html_url": "https://github.com/dlyuanfen/imusic/actions/runs/52513993909",
-    "id": 52513993909,
+    "html_url": "https://github.com/dlyuanfen/imusic/actions/runs/52818896499",
+    "id": 52818896499,
     "name": "Build Antunes plugin",
-    "run_number": 131,
+    "run_number": 134,
     "status": "completed"
    },
    {
     "conclusion": "success",
-    "created_at": "2026-12-29T02:50:22Z",
-    "display_title": "Build imusic CarPlay test IPA",
+    "created_at": "2026-12-30T19:01:20Z",
+    "display_title": "imusic 3.0.6：修复设置页预览样式残留 dual/solid 编译错误",
     "head_branch": "main",
-    "html_url": "https://github.com/dlyuanfen/imusic/actions/runs/52436176948",
-    "id": 52436176948,
-    "name": "Build imusic CarPlay test IPA",
-    "run_number": 2,
-    "status": "completed"
-   },
-   {
-    "conclusion": "success",
-    "created_at": "2026-12-29T02:32:59Z",
-    "display_title": "Build imusic CarPlay test IPA",
-    "head_branch": "main",
-    "html_url": "https://github.com/dlyuanfen/imusic/actions/runs/52433928675",
-    "id": 52433928675,
-    "name": "Build imusic CarPlay test IPA",
-    "run_number": 1,
-    "status": "completed"
-   },
-   {
-    "conclusion": "success",
-    "created_at": "2026-12-29T02:10:25Z",
-    "display_title": "icon: clay vinyl AppIcon (imusic 3.0.5)",
-    "head_branch": "main",
-    "html_url": "https://github.com/dlyuanfen/imusic/actions/runs/52430956156",
-    "id": 52430956156,
+    "html_url": "https://github.com/dlyuanfen/imusic/actions/runs/52818896469",
+    "id": 52818896469,
     "name": "Build Antunes IPA (iOS)",
-    "run_number": 20,
+    "run_number": 23,
     "status": "completed"
    },
    {
-    "conclusion": "success",
-    "created_at": "2026-12-29T00:14:29Z",
-    "display_title": "build: Antunes 5.6, IPA 3.0.5, clay vinyl icon",
+    "conclusion": "failure",
+    "created_at": "2026-12-30T18:21:09Z",
+    "display_title": "imusic 3.0.6：workflow 更新",
     "head_branch": "main",
-    "html_url": "https://github.com/dlyuanfen/imusic/actions/runs/52415162891",
-    "id": 52415162891,
+    "html_url": "https://github.com/dlyuanfen/imusic/actions/runs/52811907501",
+    "id": 52811907501,
+    "name": "Build Antunes plugin",
+    "run_number": 133,
+    "status": "completed"
+   },
+   {
+    "conclusion": "failure",
+    "created_at": "2026-12-30T18:21:09Z",
+    "display_title": "imusic 3.0.6：workflow 更新",
+    "head_branch": "main",
+    "html_url": "https://github.com/dlyuanfen/imusic/actions/runs/52811907090",
+    "id": 52811907090,
     "name": "Build Antunes IPA (iOS)",
-    "run_number": 19,
+    "run_number": 22,
+    "status": "completed"
+   },
+   {
+    "conclusion": "failure",
+    "created_at": "2026-12-30T18:20:32Z",
+    "display_title": "imusic 3.0.6：DLNA 投送、CarPlay 双栏、设置页整理，汽水验证码修复",
+    "head_branch": "main",
+    "html_url": "https://github.com/dlyuanfen/imusic/actions/runs/52811802274",
+    "id": 52811802274,
+    "name": "Build Antunes plugin",
+    "run_number": 132,
     "status": "completed"
    }
   ],
@@ -231,6 +231,17 @@
   "dlyuanfen/workflow-ios": [
    {
     "conclusion": null,
+    "created_at": "2026-12-30T22:16:20Z",
+    "display_title": "Update status",
+    "head_branch": "main",
+    "html_url": "https://github.com/dlyuanfen/workflow-ios/actions/runs/52851231866",
+    "id": 52851231866,
+    "name": "Update status",
+    "run_number": 10,
+    "status": "in_progress"
+   },
+   {
+    "conclusion": "success",
     "created_at": "2026-12-30T16:25:51Z",
     "display_title": "Update status",
     "head_branch": "main",
@@ -238,7 +249,7 @@
     "id": 52791361641,
     "name": "Update status",
     "run_number": 9,
-    "status": "in_progress"
+    "status": "completed"
    },
    {
     "conclusion": "success",
@@ -271,17 +282,6 @@
     "id": 52609071255,
     "name": "Update status",
     "run_number": 6,
-    "status": "completed"
-   },
-   {
-    "conclusion": "success",
-    "created_at": "2026-12-29T13:00:10Z",
-    "display_title": "Update status",
-    "head_branch": "main",
-    "html_url": "https://github.com/dlyuanfen/workflow-ios/actions/runs/52525891109",
-    "id": 52525891109,
-    "name": "Update status",
-    "run_number": 5,
     "status": "completed"
    }
   ],
@@ -343,5 +343,5 @@
    }
   ]
  },
- "updated_at": "2026-12-30T16:26:02Z"
+ "updated_at": "2026-12-30T22:16:32Z"
 }
