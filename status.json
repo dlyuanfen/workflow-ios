@@ -2,6 +2,17 @@
  "repos": {
   "dlyuanfen/github-store-ios": [
    {
+    "conclusion": null,
+    "created_at": "2026-12-31T17:07:04Z",
+    "display_title": "订阅源刷新：爱学习 1.5.0 游戏乐园",
+    "head_branch": "main",
+    "html_url": "https://github.com/dlyuanfen/github-store-ios/actions/runs/53005349839",
+    "id": 53005349839,
+    "name": "Build GitHub Store IPA",
+    "run_number": 64,
+    "status": "in_progress"
+   },
+   {
     "conclusion": "success",
     "created_at": "2026-12-30T20:04:56Z",
     "display_title": "订阅源刷新：红果 1.3.0",
@@ -44,20 +55,53 @@
     "name": "Build GitHub Store IPA",
     "run_number": 60,
     "status": "completed"
-   },
-   {
-    "conclusion": "success",
-    "created_at": "2026-12-30T17:44:34Z",
-    "display_title": "订阅源刷新：爱学习 1.4.1",
-    "head_branch": "main",
-    "html_url": "https://github.com/dlyuanfen/github-store-ios/actions/runs/52805453137",
-    "id": 52805453137,
-    "name": "Build GitHub Store IPA",
-    "run_number": 59,
-    "status": "completed"
    }
   ],
   "dlyuanfen/hongguo": [
+   {
+    "conclusion": "success",
+    "created_at": "2026-12-31T16:31:18Z",
+    "display_title": "Update build-plugin and build-ipa workflows",
+    "head_branch": "main",
+    "html_url": "https://github.com/dlyuanfen/hongguo/actions/runs/53000088153",
+    "id": 53000088153,
+    "name": "Build Hongguo plugin",
+    "run_number": 42,
+    "status": "completed"
+   },
+   {
+    "conclusion": "success",
+    "created_at": "2026-12-31T16:31:18Z",
+    "display_title": "Update build-plugin and build-ipa workflows",
+    "head_branch": "main",
+    "html_url": "https://github.com/dlyuanfen/hongguo/actions/runs/53000088111",
+    "id": 53000088111,
+    "name": "Build Hongguo IPA",
+    "run_number": 24,
+    "status": "completed"
+   },
+   {
+    "conclusion": "success",
+    "created_at": "2026-12-31T16:30:22Z",
+    "display_title": "红果 1.3.1：选集灰橙与自动定位、追剧更新提醒、追更日历、剩余集数、自动换线重试扩大",
+    "head_branch": "main",
+    "html_url": "https://github.com/dlyuanfen/hongguo/actions/runs/52999941052",
+    "id": 52999941052,
+    "name": "Build Hongguo plugin",
+    "run_number": 41,
+    "status": "completed"
+   },
+   {
+    "conclusion": "failure",
+    "created_at": "2026-12-31T16:30:22Z",
+    "display_title": "红果 1.3.1：选集灰橙与自动定位、追剧更新提醒、追更日历、剩余集数、自动换线重试扩大",
+    "head_branch": "main",
+    "html_url": "https://github.com/dlyuanfen/hongguo/actions/runs/52999941050",
+    "id": 52999941050,
+    "name": "Build Hongguo IPA",
+    "run_number": 23,
+    "status": "completed"
+   },
    {
     "conclusion": "success",
     "created_at": "2026-12-30T19:07:45Z",
@@ -67,50 +111,6 @@
     "id": 52820023100,
     "name": "Build Hongguo IPA",
     "run_number": 22,
-    "status": "completed"
-   },
-   {
-    "conclusion": "success",
-    "created_at": "2026-12-30T19:07:45Z",
-    "display_title": "红果 1.3.0：重触发插件构建（容量取消）",
-    "head_branch": "main",
-    "html_url": "https://github.com/dlyuanfen/hongguo/actions/runs/52820023087",
-    "id": 52820023087,
-    "name": "Build Hongguo plugin",
-    "run_number": 40,
-    "status": "completed"
-   },
-   {
-    "conclusion": "success",
-    "created_at": "2026-12-30T18:42:44Z",
-    "display_title": "红果 1.3.0：修复清晰度菜单嵌套（上游已含下载画质菜单）",
-    "head_branch": "main",
-    "html_url": "https://github.com/dlyuanfen/hongguo/actions/runs/52815705777",
-    "id": 52815705777,
-    "name": "Build Hongguo IPA",
-    "run_number": 21,
-    "status": "completed"
-   },
-   {
-    "conclusion": "failure",
-    "created_at": "2026-12-30T18:42:44Z",
-    "display_title": "红果 1.3.0：修复清晰度菜单嵌套（上游已含下载画质菜单）",
-    "head_branch": "main",
-    "html_url": "https://github.com/dlyuanfen/hongguo/actions/runs/52815705745",
-    "id": 52815705745,
-    "name": "Build Hongguo plugin",
-    "run_number": 39,
-    "status": "completed"
-   },
-   {
-    "conclusion": "failure",
-    "created_at": "2026-12-30T18:15:14Z",
-    "display_title": "红果 1.3.0：workflow 更新",
-    "head_branch": "main",
-    "html_url": "https://github.com/dlyuanfen/hongguo/actions/runs/52810869916",
-    "id": 52810869916,
-    "name": "Build Hongguo plugin",
-    "run_number": 38,
     "status": "completed"
    }
   ],
@@ -174,6 +174,17 @@
   "dlyuanfen/workflow-ios": [
    {
     "conclusion": null,
+    "created_at": "2026-12-31T17:33:25Z",
+    "display_title": "Update status",
+    "head_branch": "main",
+    "html_url": "https://github.com/dlyuanfen/workflow-ios/actions/runs/53009227338",
+    "id": 53009227338,
+    "name": "Update status",
+    "run_number": 13,
+    "status": "in_progress"
+   },
+   {
+    "conclusion": "success",
     "created_at": "2026-12-31T09:52:34Z",
     "display_title": "Update status",
     "head_branch": "main",
@@ -181,7 +192,7 @@
     "id": 52943110190,
     "name": "Update status",
     "run_number": 12,
-    "status": "in_progress"
+    "status": "completed"
    },
    {
     "conclusion": "success",
@@ -215,20 +226,31 @@
     "name": "Update status",
     "run_number": 9,
     "status": "completed"
-   },
-   {
-    "conclusion": "success",
-    "created_at": "2026-12-30T08:30:33Z",
-    "display_title": "Update status",
-    "head_branch": "main",
-    "html_url": "https://github.com/dlyuanfen/workflow-ios/actions/runs/52712278633",
-    "id": 52712278633,
-    "name": "Update status",
-    "run_number": 8,
-    "status": "completed"
    }
   ],
   "dlyuanfen/yuedu": [
+   {
+    "conclusion": "success",
+    "created_at": "2026-12-31T16:59:27Z",
+    "display_title": "阅读 1.6.15：刷新更新通道",
+    "head_branch": "main",
+    "html_url": "https://github.com/dlyuanfen/yuedu/actions/runs/53004202335",
+    "id": 53004202335,
+    "name": "Build Banye plugin",
+    "run_number": 134,
+    "status": "completed"
+   },
+   {
+    "conclusion": "success",
+    "created_at": "2026-12-31T16:34:48Z",
+    "display_title": "阅读 1.6.15：听书语速滑杆、高亮跟随、搜索更新时间、换源保留进度、页眉页脚自定义、间距细调",
+    "head_branch": "main",
+    "html_url": "https://github.com/dlyuanfen/yuedu/actions/runs/53000618411",
+    "id": 53000618411,
+    "name": "Build Banye plugin",
+    "run_number": 133,
+    "status": "completed"
+   },
    {
     "conclusion": "success",
     "created_at": "2026-12-29T13:18:03Z",
@@ -261,30 +283,8 @@
     "name": "Build Banye plugin",
     "run_number": 130,
     "status": "completed"
-   },
-   {
-    "conclusion": "success",
-    "created_at": "2026-12-29T10:48:22Z",
-    "display_title": "阅读 update.json/update-ipa.json 刷新至 1.6.14",
-    "head_branch": "main",
-    "html_url": "https://github.com/dlyuanfen/yuedu/actions/runs/52504328013",
-    "id": 52504328013,
-    "name": "Build Banye plugin",
-    "run_number": 129,
-    "status": "completed"
-   },
-   {
-    "conclusion": "success",
-    "created_at": "2026-12-29T10:31:43Z",
-    "display_title": "阅读 1.6.14 构建重试 4（runner 容量取消后重新触发）",
-    "head_branch": "main",
-    "html_url": "https://github.com/dlyuanfen/yuedu/actions/runs/52501652255",
-    "id": 52501652255,
-    "name": "Build Banye plugin",
-    "run_number": 128,
-    "status": "completed"
    }
   ]
  },
- "updated_at": "2026-12-31T09:52:41Z"
+ "updated_at": "2026-12-31T17:33:38Z"
 }
