@@ -171,66 +171,20 @@
     "status": "completed"
    }
   ],
-  "dlyuanfen/telegram-lite-ios": [
-   {
-    "conclusion": "success",
-    "created_at": "2026-12-29T23:38:39Z",
-    "display_title": "介绍文案清理：只写功能，不写基于说法",
-    "head_branch": "main",
-    "html_url": "https://github.com/dlyuanfen/telegram-lite-ios/actions/runs/52638505174",
-    "id": 52638505174,
-    "name": "Build Telegram Lite IPA",
-    "run_number": 14,
-    "status": "completed"
-   },
-   {
-    "conclusion": "success",
-    "created_at": "2026-12-28T18:14:10Z",
-    "display_title": "重跑构建4（runner容量）",
-    "head_branch": "main",
-    "html_url": "https://github.com/dlyuanfen/telegram-lite-ios/actions/runs/52355715558",
-    "id": 52355715558,
-    "name": "Build Telegram Lite IPA",
-    "run_number": 13,
-    "status": "completed"
-   },
-   {
-    "conclusion": "failure",
-    "created_at": "2026-12-28T17:53:48Z",
-    "display_title": "重跑构建3（runner容量）",
-    "head_branch": "main",
-    "html_url": "https://github.com/dlyuanfen/telegram-lite-ios/actions/runs/52352136978",
-    "id": 52352136978,
-    "name": "Build Telegram Lite IPA",
-    "run_number": 12,
-    "status": "completed"
-   },
-   {
-    "conclusion": "failure",
-    "created_at": "2026-12-28T17:37:17Z",
-    "display_title": "重跑构建2（runner容量）",
-    "head_branch": "main",
-    "html_url": "https://github.com/dlyuanfen/telegram-lite-ios/actions/runs/52349276404",
-    "id": 52349276404,
-    "name": "Build Telegram Lite IPA",
-    "run_number": 11,
-    "status": "completed"
-   },
-   {
-    "conclusion": "failure",
-    "created_at": "2026-12-28T17:16:41Z",
-    "display_title": "重跑构建（runner容量）",
-    "head_branch": "main",
-    "html_url": "https://github.com/dlyuanfen/telegram-lite-ios/actions/runs/52345620868",
-    "id": 52345620868,
-    "name": "Build Telegram Lite IPA",
-    "run_number": 10,
-    "status": "completed"
-   }
-  ],
   "dlyuanfen/workflow-ios": [
    {
     "conclusion": null,
+    "created_at": "2026-12-31T09:52:34Z",
+    "display_title": "Update status",
+    "head_branch": "main",
+    "html_url": "https://github.com/dlyuanfen/workflow-ios/actions/runs/52943110190",
+    "id": 52943110190,
+    "name": "Update status",
+    "run_number": 12,
+    "status": "in_progress"
+   },
+   {
+    "conclusion": "success",
     "created_at": "2026-12-31T02:45:29Z",
     "display_title": "Update status",
     "head_branch": "main",
@@ -238,7 +192,7 @@
     "id": 52888679331,
     "name": "Update status",
     "run_number": 11,
-    "status": "in_progress"
+    "status": "completed"
    },
    {
     "conclusion": "success",
@@ -271,17 +225,6 @@
     "id": 52712278633,
     "name": "Update status",
     "run_number": 8,
-    "status": "completed"
-   },
-   {
-    "conclusion": "success",
-    "created_at": "2026-12-30T01:34:56Z",
-    "display_title": "Update status",
-    "head_branch": "main",
-    "html_url": "https://github.com/dlyuanfen/workflow-ios/actions/runs/52655694960",
-    "id": 52655694960,
-    "name": "Update status",
-    "run_number": 7,
     "status": "completed"
    }
   ],
@@ -343,5 +286,5 @@
    }
   ]
  },
- "updated_at": "2026-12-31T02:45:47Z"
+ "updated_at": "2026-12-31T09:52:41Z"
 }
