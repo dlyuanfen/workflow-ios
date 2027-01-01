@@ -3,6 +3,17 @@
   "dlyuanfen/github-store-ios": [
    {
     "conclusion": "success",
+    "created_at": "2027-01-01T03:32:34Z",
+    "display_title": "订阅源：红果更新至 1.3.3",
+    "head_branch": "main",
+    "html_url": "https://github.com/dlyuanfen/github-store-ios/actions/runs/53082736266",
+    "id": 53082736266,
+    "name": "Build GitHub Store IPA",
+    "run_number": 66,
+    "status": "completed"
+   },
+   {
+    "conclusion": "success",
     "created_at": "2026-12-31T17:43:29Z",
     "display_title": "订阅源：红果更新至 1.3.1",
     "head_branch": "main",
@@ -44,20 +55,31 @@
     "name": "Build GitHub Store IPA",
     "run_number": 62,
     "status": "completed"
-   },
-   {
-    "conclusion": "success",
-    "created_at": "2026-12-30T19:36:54Z",
-    "display_title": "订阅源刷新：imusic 3.0.6",
-    "head_branch": "main",
-    "html_url": "https://github.com/dlyuanfen/github-store-ios/actions/runs/52825051694",
-    "id": 52825051694,
-    "name": "Build GitHub Store IPA",
-    "run_number": 61,
-    "status": "completed"
    }
   ],
   "dlyuanfen/hongguo": [
+   {
+    "conclusion": "success",
+    "created_at": "2027-01-01T03:19:36Z",
+    "display_title": "红果 1.3.3：去掉图标三角顶点圆点，构建号 16",
+    "head_branch": "main",
+    "html_url": "https://github.com/dlyuanfen/hongguo/actions/runs/53081366860",
+    "id": 53081366860,
+    "name": "Build Hongguo plugin",
+    "run_number": 44,
+    "status": "completed"
+   },
+   {
+    "conclusion": "success",
+    "created_at": "2027-01-01T03:19:36Z",
+    "display_title": "红果 1.3.3：去掉图标三角顶点圆点，构建号 16",
+    "head_branch": "main",
+    "html_url": "https://github.com/dlyuanfen/hongguo/actions/runs/53081366791",
+    "id": 53081366791,
+    "name": "Build Hongguo IPA",
+    "run_number": 26,
+    "status": "completed"
+   },
    {
     "conclusion": "success",
     "created_at": "2027-01-01T02:26:56Z",
@@ -89,28 +111,6 @@
     "id": 53000088153,
     "name": "Build Hongguo plugin",
     "run_number": 42,
-    "status": "completed"
-   },
-   {
-    "conclusion": "success",
-    "created_at": "2026-12-31T16:31:18Z",
-    "display_title": "Update build-plugin and build-ipa workflows",
-    "head_branch": "main",
-    "html_url": "https://github.com/dlyuanfen/hongguo/actions/runs/53000088111",
-    "id": 53000088111,
-    "name": "Build Hongguo IPA",
-    "run_number": 24,
-    "status": "completed"
-   },
-   {
-    "conclusion": "success",
-    "created_at": "2026-12-31T16:30:22Z",
-    "display_title": "红果 1.3.1：选集灰橙与自动定位、追剧更新提醒、追更日历、剩余集数、自动换线重试扩大",
-    "head_branch": "main",
-    "html_url": "https://github.com/dlyuanfen/hongguo/actions/runs/52999941052",
-    "id": 52999941052,
-    "name": "Build Hongguo plugin",
-    "run_number": 41,
     "status": "completed"
    }
   ],
@@ -174,6 +174,17 @@
   "dlyuanfen/workflow-ios": [
    {
     "conclusion": null,
+    "created_at": "2027-01-01T11:19:09Z",
+    "display_title": "Update status",
+    "head_branch": "main",
+    "html_url": "https://github.com/dlyuanfen/workflow-ios/actions/runs/53131045249",
+    "id": 53131045249,
+    "name": "Update status",
+    "run_number": 16,
+    "status": "in_progress"
+   },
+   {
+    "conclusion": "success",
     "created_at": "2027-01-01T03:18:30Z",
     "display_title": "Update status",
     "head_branch": "main",
@@ -181,7 +192,7 @@
     "id": 53081251195,
     "name": "Update status",
     "run_number": 15,
-    "status": "in_progress"
+    "status": "completed"
    },
    {
     "conclusion": "success",
@@ -214,17 +225,6 @@
     "id": 52943110190,
     "name": "Update status",
     "run_number": 12,
-    "status": "completed"
-   },
-   {
-    "conclusion": "success",
-    "created_at": "2026-12-31T02:45:29Z",
-    "display_title": "Update status",
-    "head_branch": "main",
-    "html_url": "https://github.com/dlyuanfen/workflow-ios/actions/runs/52888679331",
-    "id": 52888679331,
-    "name": "Update status",
-    "run_number": 11,
     "status": "completed"
    }
   ],
@@ -286,5 +286,5 @@
    }
   ]
  },
- "updated_at": "2027-01-01T03:18:36Z"
+ "updated_at": "2027-01-01T11:19:17Z"
 }
